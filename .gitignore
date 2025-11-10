@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+env/
+.python-version
+
+# Byte-compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts and temporary files
+build/
+dist/
+*.egg-info/
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Sensitive data and logs
+local_settings.py
+db.sqlite3
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
